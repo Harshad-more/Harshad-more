@@ -40,13 +40,13 @@
 
 ## 📂 Featured Projects
 
-- ## 📂 Featured Projects
-
-- **Placement Assistant** – Placement and application tracking platform.  
-  [🌐 Live Demo]placement-assistant-azure.vercel.app | [💻 Code][(PASTE_REPO_URL)](https://github.com/Harshad-more/placement-assistant)
+-- **Placement Assistant** – Placement and application tracking platform.  
+  [🌐 Live Demo](https://placement-assistant-azure.vercel.app) | [💻 Code](https://github.com/Harshad-more/placement-assistant)
 - **RateHub** – Store rating and management system.  
-  [🌐 Live Demo]store-rating-app-71ld.vercel.app | [💻 Code][(PASTE_REPO_URL)](https://github.com/Harshad-more/store-rating-app)
-- **AI Trip Manager** – AI-powered travel planning application.  
+  [🌐 Live Demo](https://store-rating-app-71ld.vercel.app) | [💻 Code](https://github.com/Harshad-more/store-rating-app)
+- **AI Trip Manager** – AI-powered travel planning application.
+
+---
  
 ---
 
